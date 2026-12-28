@@ -1,0 +1,54 @@
+.container {
+  position: relative;
+  display: inline-block;
+}
+
+.hoverArea {
+  display: inline-block;
+  cursor: pointer;
+  position: relative;
+  z-index: 10;
+}
+
+/* Full-width layer the icons fall through; it ends at the bottom of the waves,
+   and the waves are drawn on top so the icons sink behind them. */
+.rainLayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: -180px; /* how far the waves reach below the hero on small screens */
+  overflow: hidden;
+  pointer-events: none;
+}
+
+@media (min-width: 1024px) {
+  .rainLayer {
+    bottom: -260px; /* wave height (380px) minus its overlap (120px) */
+  }
+}
+
+.svgWrapper {
+  position: absolute;
+  font-family: var(--font-mono), monospace;
+  font-size: 32px;
+  line-height: 1;
+  pointer-events: none;
+  animation-name: fall;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(var(--fall));
+    opacity: 0;
+  }
+}

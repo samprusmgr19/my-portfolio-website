@@ -1,0 +1,39 @@
+.ringContainer {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  z-index: 1;
+  pointer-events: auto;
+  top: 30%;
+  left: calc(100% - 130px);
+}
+
+@media (min-width: 1024px) {
+  .ringContainer {
+    left: 80%;
+  }
+}
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  border-top: 8px solid transparent;
+  transition: color 0.3s ease-in-out; /* Smooth color transition on hover */
+}
+
+.innerRing {
+  width: 30px;
+  height: 30px;
+  border: 2px solid transparent;
+  top: 36px;
+  left: 36px;
+  animation: spinAnti 10s linear infinite;
+}
+
+@keyframes spinAnti {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-360deg);
+  }
+}

@@ -1,0 +1,96 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  height: 160px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    height: 240px;
+  }
+}
+
+.svg {
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Initial state */
+.svg path {
+  stroke: var(--color-border);
+  transition: d 0.3s ease, stroke 0.3s ease;
+}
+
+/* Hover state */
+.container:hover .svg path {
+  stroke: var(--color-accent);
+  animation: waveAnimation 4s ease-in-out infinite;
+}
+
+@keyframes waveAnimation {
+  0% {
+    d: path("M0,200 L1800,200"); /* Initial straight line */
+  }
+  12.5% {
+    d: path(
+      "M0,160 Q 180,200 360,160 T 720,160 T 1080,160 T 1440,160 T 1800,160"
+    );
+  }
+  25% {
+    d: path(
+      "M0,200 Q 180,120 360,200 T 720,200 T 1080,200 T 1440,200 T 1800,200"
+    );
+  }
+  37.5% {
+    d: path(
+      "M0,160 Q 180,200 360,160 T 720,160 T 1080,160 T 1440,160 T 1800,160"
+    );
+  }
+  50% {
+    d: path(
+      "M0,200 Q 180,120 360,200 T 720,200 T 1080,200 T 1440,200 T 1800,200"
+    );
+  }
+  62.5% {
+    d: path(
+      "M0,160 Q 180,200 360,160 T 720,160 T 1080,160 T 1440,160 T 1800,160"
+    );
+  }
+  75% {
+    d: path(
+      "M0,200 Q 180,120 360,200 T 720,200 T 1080,200 T 1440,200 T 1800,200"
+    );
+  }
+  87.5% {
+    d: path(
+      "M0,160 Q 180,200 360,160 T 720,160 T 1080,160 T 1440,160 T 1800,160"
+    );
+  }
+  100% {
+    d: path("M0,200 L1800,200"); /* Reset to straight line */
+  }
+}
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1; /* Keep the text above the line */
+  width: max-content;
+  max-width: 100%;
+  padding: 0 16px;
+  text-align: center;
+  background: var(--color-bg); /* hides the line behind the text */
+}
+
+/* On large screens, left-align the text so the line trails off to the right */
+@media (min-width: 1024px) {
+  .overlay {
+    left: 0;
+    transform: translateY(-50%);
+    padding: 0 24px 0 0;
+    text-align: left;
+  }
+}

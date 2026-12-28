@@ -1,0 +1,58 @@
+.sky {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 20;
+  /* "screen" only lightens what's underneath, so white text stays crisp
+     while the dark background picks up a soft cloud shape. */
+  mix-blend-mode: screen;
+}
+
+.cloud {
+  position: absolute;
+  left: 0;
+  fill: var(--color-cloud);
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+  animation-iteration-count: 1;
+  will-change: transform;
+}
+
+.tinted {
+  fill: var(--color-accent);
+}
+
+.driftRight {
+  animation-name: driftRight;
+}
+
+.driftLeft {
+  animation-name: driftLeft;
+}
+
+@keyframes driftRight {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100vw);
+  }
+}
+
+@keyframes driftLeft {
+  from {
+    transform: translateX(100vw);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+/* With reduced motion, show the clouds standing still instead. */
+@media (prefers-reduced-motion: reduce) {
+  .cloud {
+    animation: none !important;
+    left: var(--rest-x);
+  }
+}

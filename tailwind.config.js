@@ -7,10 +7,23 @@ module.exports = {
   ],
   theme: {
     extend: {
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "gradient-conic":
-          "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
+      // Theme colours live as CSS variables in app/globals.css so the
+      // CSS modules and Tailwind classes always stay in sync.
+      colors: {
+        background: "var(--color-bg)",
+        surface: "var(--color-surface)",
+        border: "var(--color-border)",
+        foreground: "var(--color-fg)",
+        muted: "var(--color-muted)",
+        accent: {
+          DEFAULT: "var(--color-accent)",
+          hover: "var(--color-accent-hover)",
+          soft: "var(--color-accent-soft)",
+        },
+      },
+      fontFamily: {
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
     },
   },
