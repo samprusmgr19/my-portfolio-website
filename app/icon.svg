@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Samprus pixel S logo. Colours match the accent and accent-soft colours in globals.css -->
+  <rect x="39" y="11" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="53" y="11" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="67" y="11" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="25" y="25" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="25" y="39" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="39" y="53" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="53" y="53" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="67" y="53" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="81" y="67" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="81" y="81" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="25" y="95" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="39" y="95" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="53" y="95" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="67" y="95" width="12" height="12" rx="2" fill="#ef4444"/>
+  <rect x="81" y="11" width="12" height="12" rx="2" fill="#fecaca"/>
+</svg>

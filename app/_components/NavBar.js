@@ -1,5 +1,5 @@
 import Link from "next/link";
-import CircularLogo from "./CircularLogo";
+import PixelLogo from "./PixelLogo";
 import HamburgerMenu from "./Hamburger";
 import NavLinks from "./NavLinks";
 
@@ -11,7 +11,7 @@ function NavBar() {
           href="/"
           className="flex items-center gap-3 text-base font-semibold tracking-tight text-foreground"
         >
-          <CircularLogo src="/LogoBlackandRed.png" alt="" size={36} />
+          <PixelLogo size={36} />
           Sameer Thapa
         </Link>
 
